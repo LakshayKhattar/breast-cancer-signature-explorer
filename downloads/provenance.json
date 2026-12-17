@@ -1,0 +1,952 @@
+{
+  "schemaVersion": 1,
+  "computedAt": "2026-10-04",
+  "primary": {
+    "accession": "GSE58135",
+    "platform": "GPL11154 \u00b7 Illumina HiSeq 2000",
+    "comparison": "ER-positive / HER2-negative tumours vs normal breast",
+    "tumorSamples": 42,
+    "normalSamples": 5,
+    "samples": 47,
+    "availableSamples": 168,
+    "genesAvailable": 46577,
+    "genesTested": 13951,
+    "filter": "FPKM \u2265 1 in at least 5 of the 47 included samples",
+    "method": "Two-sided Welch t-test on log2(FPKM + 1), treating the groups as independent; Benjamini\u2013Hochberg correction across all tested genes",
+    "effect": "Mean tumour \u2212 normal shift in log2(FPKM + 1)",
+    "samplesManifest": [
+      {
+        "accession": "GSM1401676",
+        "column": "GSM1401676",
+        "title": "00-11-A037b",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401676/suppl/GSM1401676_SL10633_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "eb7e3f5fb8aa537d51259f5cbc03c1e671c4bfa8811151ac3886336921452cd1"
+      },
+      {
+        "accession": "GSM1401677",
+        "column": "GSM1401677",
+        "title": "01-01-A061a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401677/suppl/GSM1401677_SL10635_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "128d66c3cf7b579da5bb0998fc88208ffcf6d63f0b9aea46260071ea85ad2048"
+      },
+      {
+        "accession": "GSM1401678",
+        "column": "GSM1401678",
+        "title": "01-02-A056a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401678/suppl/GSM1401678_SL10637_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "c3e81d66cb6aab53ff044ca977fb7d25e315f08341588509455fcb1c03b4597d"
+      },
+      {
+        "accession": "GSM1401679",
+        "column": "GSM1401679",
+        "title": "01-02-A325a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401679/suppl/GSM1401679_SL10639_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "ed3b0cf2ee0a99f709bf1c438ffd337b36a637f760f16d8519bf6215148fbbe0"
+      },
+      {
+        "accession": "GSM1401680",
+        "column": "GSM1401680",
+        "title": "01-03-A207a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401680/suppl/GSM1401680_SL10641_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "70e68ae66120b9d5659c079248cb95d6d56e090050046ba4bda17b1fb44cbb9a"
+      },
+      {
+        "accession": "GSM1401681",
+        "column": "GSM1401681",
+        "title": "01-03-A373a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401681/suppl/GSM1401681_SL10643_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "ee89a1edd7db023df7bb890e2d152e086bd1390aaa6bdc67bbd50f5e8508139b"
+      },
+      {
+        "accession": "GSM1401682",
+        "column": "GSM1401682",
+        "title": "01-05-A181a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401682/suppl/GSM1401682_SL10644_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "bc8401d3facb9f8415bb11d55a6045bbc76313c250022772a545b7b56a781972"
+      },
+      {
+        "accession": "GSM1401683",
+        "column": "GSM1401683",
+        "title": "01-05-A359a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401683/suppl/GSM1401683_SL10646_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "54a574a5aaa3c7ef2bc4ff8a0ee8a963e18d317fa04518bc9ae490c4fe8c8f4b"
+      },
+      {
+        "accession": "GSM1401684",
+        "column": "GSM1401684",
+        "title": "01-07-A281b",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401684/suppl/GSM1401684_SL10648_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "1d029c3d0a06cd580835de2f8d335e86515185f9d23ad030ca73580283970372"
+      },
+      {
+        "accession": "GSM1401685",
+        "column": "GSM1401685",
+        "title": "02-01-A013a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401685/suppl/GSM1401685_SL10650_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "4be25d118f30ad4817b7c1fffff5a4d812fc4fe0bb06abe27d399695d83b9756"
+      },
+      {
+        "accession": "GSM1401686",
+        "column": "GSM1401686",
+        "title": "02-04-A362a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401686/suppl/GSM1401686_SL10653_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "e6e83756628484dd05ef5fa8e04b5c44cbf2864ab16d4dd34db946b446d0bd59"
+      },
+      {
+        "accession": "GSM1401687",
+        "column": "GSM1401687",
+        "title": "02-05-A203b",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401687/suppl/GSM1401687_SL10655_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "c99c342cf5dc79a6f456b86510c9449266e3b03e2f52b04d99c94f3665fe898f"
+      },
+      {
+        "accession": "GSM1401688",
+        "column": "GSM1401688",
+        "title": "02-06-A431a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401688/suppl/GSM1401688_SL10658_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "daa22551b8243f189e0aecf923d7b09489a034b62c8c765f4ed9270dc9e4de57"
+      },
+      {
+        "accession": "GSM1401689",
+        "column": "GSM1401689",
+        "title": "03-01-A341c",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401689/suppl/GSM1401689_SL10659_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "c37f985e4a1261faa6e96343986b4490d56bb513364f9842143d27b9f43a4e2a"
+      },
+      {
+        "accession": "GSM1401690",
+        "column": "GSM1401690",
+        "title": "03-02-A013a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401690/suppl/GSM1401690_SL10661_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "de5e4397f706a3d14d6d577369a59affb941256deaaf5c5fbabab6b2aafefe83"
+      },
+      {
+        "accession": "GSM1401691",
+        "column": "GSM1401691",
+        "title": "03-03-A069a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401691/suppl/GSM1401691_SL10663_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "3cb3f38b2cb4532e5b6881a5f8e005262639ea88f45f332cee52bce2edee6d3b"
+      },
+      {
+        "accession": "GSM1401692",
+        "column": "GSM1401692",
+        "title": "03-03-A117b",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401692/suppl/GSM1401692_SL10665_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "b0707e0321621f6a56d616da6095d3f2d4e453f5ef5ae7ccfaf1bcc82e4f34d7"
+      },
+      {
+        "accession": "GSM1401693",
+        "column": "GSM1401693",
+        "title": "04-07-A414a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401693/suppl/GSM1401693_SL10679_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "c51931a619fe8caac3be3743a5b69a84d58c2a20a82a95e3c8fbce263a5ae40d"
+      },
+      {
+        "accession": "GSM1401694",
+        "column": "GSM1401694",
+        "title": "04-07-A432a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401694/suppl/GSM1401694_SL10791_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "eff6fdd7d607492ba9a84fea0eae0a9f0e5356045e62437ca09643354cdec93c"
+      },
+      {
+        "accession": "GSM1401695",
+        "column": "GSM1401695",
+        "title": "04-08-A204c",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401695/suppl/GSM1401695_SL10793_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "a90977add9ff439f02fde8e58f15f44ff00cfc2d721e3bc663b509f93e774d6b"
+      },
+      {
+        "accession": "GSM1401696",
+        "column": "GSM1401696",
+        "title": "04-09-A066b",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401696/suppl/GSM1401696_SL10795_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "2a6d36048d253f384a92a5f2419f4fc17a9b04209f298af17809b2538bda8647"
+      },
+      {
+        "accession": "GSM1401697",
+        "column": "GSM1401697",
+        "title": "05-01-A256a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401697/suppl/GSM1401697_SL10797_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "53e17dddb76a6db4b7e6dcfe20e49367fd012ddec80151d373b069e07741d243"
+      },
+      {
+        "accession": "GSM1401698",
+        "column": "GSM1401698",
+        "title": "05-07-A186a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401698/suppl/GSM1401698_SL10799_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "ffc4fd913ab5ff26130ee89ad2a0115cf26fcae95442b7b84b15c1acee1d8591"
+      },
+      {
+        "accession": "GSM1401699",
+        "column": "GSM1401699",
+        "title": "05-09-A159a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401699/suppl/GSM1401699_SL10801_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "b52e7186b82bca5c814f50b73fe2a8d716494af74a47bfe01d9ebb249d83127f"
+      },
+      {
+        "accession": "GSM1401700",
+        "column": "GSM1401700",
+        "title": "05-11-A240b",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401700/suppl/GSM1401700_SL10803_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "264753482644aabbce4c6f5d29c2308edff78040de1e5b108bdfec55cc1913d6"
+      },
+      {
+        "accession": "GSM1401701",
+        "column": "GSM1401701",
+        "title": "07-10-A110a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401701/suppl/GSM1401701_SL10806_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "0ace82abc1183a32f692f711ae42f81191c23d21af5a83d54ec99b12a1baee3d"
+      },
+      {
+        "accession": "GSM1401702",
+        "column": "GSM1401702",
+        "title": "07-11-A250a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401702/suppl/GSM1401702_SL10807_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "20b7ac1df99ce9d6d40ac29b991e58005d9c4f094a7561c786de288f18d6940a"
+      },
+      {
+        "accession": "GSM1401703",
+        "column": "GSM1401703",
+        "title": "07-12-A271b",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401703/suppl/GSM1401703_SL10809_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "efb9644b25e71adf14f613cbe505bf8f4d94f1560127aa85a18ecfdba64b45ff"
+      },
+      {
+        "accession": "GSM1401704",
+        "column": "GSM1401704",
+        "title": "08-01-A301a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401704/suppl/GSM1401704_SL10810_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "fdc39e821d92f06cc02fe70ce451927158d6ed4e6807458f734a21fcfd92613e"
+      },
+      {
+        "accession": "GSM1401705",
+        "column": "GSM1401705",
+        "title": "08-02-A355a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401705/suppl/GSM1401705_SL10811_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "ed39cfd9be9b639b1a0686445afa077a6a750ebaee25a76fcfe5930c09bdac2c"
+      },
+      {
+        "accession": "GSM1401706",
+        "column": "GSM1401706",
+        "title": "08-08-A142a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401706/suppl/GSM1401706_SL10813_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "4c3a4301b1fe502643719718a1884cbaf1f8a9a85aeeeaa6027e2cb2fe0335e6"
+      },
+      {
+        "accession": "GSM1401707",
+        "column": "GSM1401707",
+        "title": "08-09-A192a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401707/suppl/GSM1401707_SL10814_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "4ef8f0cd76d225ebc839a0262c4d36f2d3857631e2fd58ae75560e46b592a0eb"
+      },
+      {
+        "accession": "GSM1401708",
+        "column": "GSM1401708",
+        "title": "09-01-A214e",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401708/suppl/GSM1401708_SL10853_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "4aeca6be866411d7eb4dd0d49890206b7dfbd49badb472e4c4291224e4fd4a34"
+      },
+      {
+        "accession": "GSM1401709",
+        "column": "GSM1401709",
+        "title": "09-03-A118a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401709/suppl/GSM1401709_SL10854_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "c4c6f8c92760ede8ae7a9ad24148901d196d7098f023678b8e1a3bf6361c06e9"
+      },
+      {
+        "accession": "GSM1401710",
+        "column": "GSM1401710",
+        "title": "09-05-A135a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401710/suppl/GSM1401710_SL10856_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "0f621746806f61ca747ac66807895a61b5175efa62af180b81e41dda151a1edf"
+      },
+      {
+        "accession": "GSM1401711",
+        "column": "GSM1401711",
+        "title": "09-05-A149a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401711/suppl/GSM1401711_SL10857_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "80bb4c34ac87b10e29fcce1272ae546c7ae0b927a61779ce25cc63f2cb9a8c4d"
+      },
+      {
+        "accession": "GSM1401712",
+        "column": "GSM1401712",
+        "title": "09-09-A106a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401712/suppl/GSM1401712_SL10858_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "67902a79494f70a0d05f9ea6a91a825e545b8225876b672127103c51bed6cf77"
+      },
+      {
+        "accession": "GSM1401713",
+        "column": "GSM1401713",
+        "title": "09-10-A057a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401713/suppl/GSM1401713_SL10860_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "8ddd867fed1a10809b78ed255febf42ca413507758824995d5a65d3cce667abc"
+      },
+      {
+        "accession": "GSM1401714",
+        "column": "GSM1401714",
+        "title": "09-11-A112a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401714/suppl/GSM1401714_SL10862_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "9ea07fa2854ad9bc9d775b0af7a73d2f5d62428c3d644640150443c7cb882906"
+      },
+      {
+        "accession": "GSM1401715",
+        "column": "GSM1401715",
+        "title": "10-01-A051a",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401715/suppl/GSM1401715_SL10864_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "92f8e93f06a31c53e3d4bbc4c277ecd645c7f6e6f3808b3585a3bdc43df23637"
+      },
+      {
+        "accession": "GSM1401716",
+        "column": "GSM1401716",
+        "title": "02-01-A055b",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401716/suppl/GSM1401716_SL12607_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "872d61abf11262cb5718f7827123d2e89dd926ac29f3aec44a926164e8b978b9"
+      },
+      {
+        "accession": "GSM1401717",
+        "column": "GSM1401717",
+        "title": "06-01-A009b",
+        "group": "Tumour",
+        "tissue": "ER+ Breast Cancer Primary Tumor",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401717/suppl/GSM1401717_SL13098_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "7990b5ed30d44d9376213932fd0503a790b4d912b8762e5c5841666f9542179b"
+      },
+      {
+        "accession": "GSM1401790",
+        "column": "GSM1401790",
+        "title": "09-12-A183c",
+        "group": "Normal breast",
+        "tissue": "Reduction Mammoplasty - No known cancer",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401790/suppl/GSM1401790_SL13089_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "60700bb038dff3b46d67f702be298f02f119c67d3a1c82b367124642801ed5e7"
+      },
+      {
+        "accession": "GSM1401791",
+        "column": "GSM1401791",
+        "title": "10-04-A001b",
+        "group": "Normal breast",
+        "tissue": "Reduction Mammoplasty - No known cancer",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401791/suppl/GSM1401791_SL13090_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "0bd4d412644fc62f29799ed59734bf687cfc86bf6f750845db7ee80fe8347394"
+      },
+      {
+        "accession": "GSM1401792",
+        "column": "GSM1401792",
+        "title": "11-01-A098b",
+        "group": "Normal breast",
+        "tissue": "Reduction Mammoplasty - No known cancer",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401792/suppl/GSM1401792_SL13091_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "721e2f311dffa73f2bf9f2ca14425f1ab27e6b35c5aba892008e5d35eec0e200"
+      },
+      {
+        "accession": "GSM1401793",
+        "column": "GSM1401793",
+        "title": "11-08-A057b",
+        "group": "Normal breast",
+        "tissue": "Reduction Mammoplasty - No known cancer",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401793/suppl/GSM1401793_SL13092_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "29d47728a85be12a8806e7b7f2d40457762fd4d7806192c19f8aad75eae062de"
+      },
+      {
+        "accession": "GSM1401794",
+        "column": "GSM1401794",
+        "title": "11-08-A076b",
+        "group": "Normal breast",
+        "tissue": "Reduction Mammoplasty - No known cancer",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1401nnn/GSM1401794/suppl/GSM1401794_SL13093_gene.fpkm_tracking.gz",
+        "included": true,
+        "reason": "",
+        "sha256": "28ea6543914688ff0ab479840bf951f849344fe4fbb6514419d7396f8621e77a"
+      }
+    ]
+  },
+  "validation": {
+    "accession": "GSE109169",
+    "platform": "GPL5175 \u00b7 Affymetrix Human Exon 1.0 ST Array",
+    "pairs": 25,
+    "genesTested": 14654,
+    "overlappingGenes": 8596,
+    "pairIDs": [
+      "2102",
+      "2110",
+      "2146",
+      "2181",
+      "2190",
+      "2280",
+      "2297",
+      "2353",
+      "2365",
+      "2397",
+      "2451",
+      "2454",
+      "2706",
+      "2780",
+      "2910",
+      "2917",
+      "2943",
+      "2972",
+      "2985",
+      "3156",
+      "3159",
+      "3197",
+      "3232",
+      "3297",
+      "3355"
+    ],
+    "comparison": "Breast tumour vs patient-matched adjacent normal tissue",
+    "method": "Paired t-test on deposited RMA log2 intensity; BH correction across 14,654 unambiguously mapped genes",
+    "mapping": "Exact gene-symbol matching only. Ambiguous/unmapped probes excluded; multiple probes per gene averaged before testing.",
+    "ambiguousOrUnmappedProbes": 4237,
+    "mappedProbes": 14839,
+    "samples": [
+      {
+        "accession": "GSM2934481",
+        "title": "2102-Normal",
+        "donor": "2102",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934482",
+        "title": "2102-Tumor",
+        "donor": "2102",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934483",
+        "title": "2110-Normal",
+        "donor": "2110",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934484",
+        "title": "2110-Tumor",
+        "donor": "2110",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934485",
+        "title": "2146-Normal",
+        "donor": "2146",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934486",
+        "title": "2146-Tumor",
+        "donor": "2146",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934487",
+        "title": "2181-Normal",
+        "donor": "2181",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934488",
+        "title": "2181-Tumor",
+        "donor": "2181",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934489",
+        "title": "2190-Normal",
+        "donor": "2190",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934490",
+        "title": "2190-Tumor",
+        "donor": "2190",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934491",
+        "title": "2280-Normal",
+        "donor": "2280",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934492",
+        "title": "2280-Tumor",
+        "donor": "2280",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934493",
+        "title": "2297-Normal",
+        "donor": "2297",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934494",
+        "title": "2297-Tumor",
+        "donor": "2297",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934495",
+        "title": "2353-Normal",
+        "donor": "2353",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934496",
+        "title": "2353-Tumor",
+        "donor": "2353",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934497",
+        "title": "2365-Normal",
+        "donor": "2365",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934498",
+        "title": "2365-Tumor",
+        "donor": "2365",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934499",
+        "title": "2397-Normal",
+        "donor": "2397",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934500",
+        "title": "2397-Tumor",
+        "donor": "2397",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934501",
+        "title": "2451-Normal",
+        "donor": "2451",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934502",
+        "title": "2451-Tumor",
+        "donor": "2451",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934503",
+        "title": "2454-Normal",
+        "donor": "2454",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934504",
+        "title": "2454-Tumor",
+        "donor": "2454",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934505",
+        "title": "2706-Normal",
+        "donor": "2706",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934506",
+        "title": "2706-Tumor",
+        "donor": "2706",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934507",
+        "title": "2780-Normal",
+        "donor": "2780",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934508",
+        "title": "2780-Tumor",
+        "donor": "2780",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934509",
+        "title": "2910-Normal",
+        "donor": "2910",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934510",
+        "title": "2910-Tumor",
+        "donor": "2910",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934511",
+        "title": "2917-Normal",
+        "donor": "2917",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934512",
+        "title": "2917-Tumor",
+        "donor": "2917",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934513",
+        "title": "2943-Normal",
+        "donor": "2943",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934514",
+        "title": "2943-Tumor",
+        "donor": "2943",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934515",
+        "title": "2972-Normal",
+        "donor": "2972",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934516",
+        "title": "2972-Tumor",
+        "donor": "2972",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934517",
+        "title": "2985-Normal",
+        "donor": "2985",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934518",
+        "title": "2985-Tumor",
+        "donor": "2985",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934519",
+        "title": "3156-Normal",
+        "donor": "3156",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934520",
+        "title": "3156-Tumor",
+        "donor": "3156",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934521",
+        "title": "3159-Normal",
+        "donor": "3159",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934522",
+        "title": "3159-Tumor",
+        "donor": "3159",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934523",
+        "title": "3197-Normal",
+        "donor": "3197",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934524",
+        "title": "3197-Tumor",
+        "donor": "3197",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934525",
+        "title": "3232-Normal",
+        "donor": "3232",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934526",
+        "title": "3232-Tumor",
+        "donor": "3232",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934527",
+        "title": "3297-Normal",
+        "donor": "3297",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934528",
+        "title": "3297-Tumor",
+        "donor": "3297",
+        "group": "Tumour"
+      },
+      {
+        "accession": "GSM2934529",
+        "title": "3355-Normal",
+        "donor": "3355",
+        "group": "Adjacent normal"
+      },
+      {
+        "accession": "GSM2934530",
+        "title": "3355-Tumor",
+        "donor": "3355",
+        "group": "Tumour"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "Primary GEO record",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58135"
+    },
+    {
+      "label": "Discovery per-sample expression files",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE58nnn/GSE58135/suppl/filelist.txt"
+    },
+    {
+      "label": "Primary sample metadata",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE58nnn/GSE58135/soft/GSE58135_family.soft.gz"
+    },
+    {
+      "label": "Independent validation GEO record",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109169"
+    },
+    {
+      "label": "Validation expression matrix",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE109nnn/GSE109169/matrix/GSE109169_series_matrix.txt.gz"
+    },
+    {
+      "label": "GPL5175 gene annotation",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL5175&targ=self&form=text&view=full"
+    },
+    {
+      "label": "GO Biological Process 2023 membership (Enrichr)",
+      "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=GO_Biological_Process_2023"
+    },
+    {
+      "label": "KEGG 2021 Human membership (Enrichr)",
+      "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=KEGG_2021_Human"
+    }
+  ],
+  "libraries": {
+    "GO": "GO_Biological_Process_2023",
+    "KEGG": "KEGG_2021_Human"
+  },
+  "inputs": [
+    {
+      "file": "GO_Biological_Process_2023.gmt",
+      "sha256": "4be7e1b5ed62ab3a8a4837743fa8c9520fc572c5d28dcad8478ed136189908b9"
+    },
+    {
+      "file": "GPL5175_unambiguous_mapping.tsv",
+      "sha256": "c437d339e9e7b30882418fba371408ae001afe04287f3186747ce0b43a837098"
+    },
+    {
+      "file": "GSE109169_series_matrix.txt.gz",
+      "sha256": "3a8223cc5ccbe055787ba807e29d4e6aa1593350d331b5ed1d58f35813322b45"
+    },
+    {
+      "file": "GSE58135_family.soft.gz",
+      "sha256": "3d2a6e6760ddf74060d49cfdc5aa861fc80909cdb2ecee73c358733fc4930904"
+    },
+    {
+      "file": "GSE58135_samples.json",
+      "sha256": "fb2c52421a8d9831fefacbf687b8b260a54f1e309a7e26ef041a43110e767298"
+    },
+    {
+      "file": "GSE58135_selected_fpkm.csv.gz",
+      "sha256": "93ea1d09f8a31eddfc6e1e76bf32a7a5e67c9ef9ab8247a5f3bfec55ebc7f028"
+    },
+    {
+      "file": "KEGG_2021_Human.gmt",
+      "sha256": "566763b3402ee1f06612cc48b57e2a0f3f92a9a9e7d1871cc2da9f940e2d609a"
+    }
+  ],
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  }
+}
